@@ -52,12 +52,4 @@ CONTRIBUTION AND SIGNIFICANCE
 
 The significance of analysis big data comes from faster decision making and provides opportunities to release new products or services. By using Hadoop will be able to analyze data immediately that helps for faster decision making. Measure users’ needs and satisfaction through analytics comes the power to give users what they want. The main contribution of this project is providing system for analysis data of a large population in one of the vital social media network as twitter.
 
-[url=http://up.harajgulf.com/][img]http://up.harajgulf.com/do.php?img=740716[/img][/url]
-
-[url=http://up.harajgulf.com/][img]http://up.harajgulf.com/do.php?img=740717[/img][/url]
-
-[url=http://up.harajgulf.com/][img]http://up.harajgulf.com/do.php?img=740718[/img][/url]
-
-[url=http://up.harajgulf.com/][img]http://up.harajgulf.com/do.php?img=740719[/img][/url]
-
-[url=http://up.harajgulf.com/][img]http://up.harajgulf.com/do.php?img=740720[/img][/url]
+[url=http://a.top4top.net/p_120dc8r1.png][img]http://a.top4top.net/s_120dc8r1.png[/img][/url]
